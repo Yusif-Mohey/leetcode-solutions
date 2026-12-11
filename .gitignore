@@ -1,1 +1,16 @@
+# Local editor settings
 .vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated build output
+build/
+*.exe
+
+# OS and language caches
+.DS_Store
+__pycache__/
+*.py[cod]
