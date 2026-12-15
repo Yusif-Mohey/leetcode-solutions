@@ -1,19 +1,13 @@
 class Solution {
-  String removeDuplicates(String s) {
-    List<String> outputStack = [];
-    for (var i = 0; i < s.length; i++) {
-      if (outputStack.isNotEmpty && s[i] == outputStack.last)
-        outputStack.removeLast();
-      else
-        outputStack.add(s[i]);
-    }
-    return outputStack.join();
+  String gcdOfStrings(String str1, String str2) {
+    String result = str1.split('').toSet().join('');
+
+    return '';
   }
 }
 
 void main(List<String> args) {
-  // String s = "abbaca";
-  // String s = "azxxzy";
-  String s = "aababaab"; // ba
-  print(Solution().removeDuplicates(s));
+  String str1 = "ABCABC";
+  String str2 = "ABC";
+  print(Solution().gcdOfStrings(str1, str2));
 }
