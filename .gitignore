@@ -1,6 +1,6 @@
 # Local editor settings
 .vscode/
-
+index.html
 # Environment variables and secrets
 .env
 .env.*
