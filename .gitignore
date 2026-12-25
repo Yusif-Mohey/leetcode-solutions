@@ -1,8 +1,5 @@
 # Local editor settings
-.vscode/*
-!.vscode/launch.json
-!.vscode/tasks.json
-!.vscode/extensions.json
+.vscode/
 index.html
 # Environment variables and secrets
 .env
