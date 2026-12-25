@@ -1,0 +1,118 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run active Python file",
+            "type": "process",
+            "command": "python3",
+            "args": ["${file}"],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run active Dart file",
+            "type": "process",
+            "command": "dart",
+            "args": ["run", "${file}"],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build active C file",
+            "type": "process",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}.c.out"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "Run active C file",
+            "type": "process",
+            "command": "${fileDirname}/${fileBasenameNoExtension}.c.out",
+            "dependsOn": "Build active C file",
+            "dependsOrder": "sequence",
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build active C++ file",
+            "type": "process",
+            "command": "g++",
+            "args": [
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}.cpp.out"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "Run active C++ file",
+            "type": "process",
+            "command": "${fileDirname}/${fileBasenameNoExtension}.cpp.out",
+            "dependsOn": "Build active C++ file",
+            "dependsOrder": "sequence",
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run active JavaScript file",
+            "type": "process",
+            "command": "node",
+            "args": ["${file}"],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build active Java file",
+            "type": "process",
+            "command": "javac",
+            "args": [
+                "-g",
+                "-d",
+                "${fileDirname}",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": "$javac"
+        },
+        {
+            "label": "Run active Java file",
+            "type": "process",
+            "command": "java",
+            "args": [
+                "-cp",
+                "${fileDirname}",
+                "${fileBasenameNoExtension}"
+            ],
+            "dependsOn": "Build active Java file",
+            "dependsOrder": "sequence",
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

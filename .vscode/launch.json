@@ -1,0 +1,59 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dart: Debug active file",
+            "request": "launch",
+            "type": "dart",
+            "program": "${file}"
+        },
+        {
+            "name": "Python: Debug active file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "cwd": "${fileDirname}"
+        },
+        {
+            "name": "C: Debug active file",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.c.out",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "MIMode": "gdb",
+            "preLaunchTask": "Build active C file",
+            "externalConsole": false
+        },
+        {
+            "name": "C++: Debug active file",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.cpp.out",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "MIMode": "gdb",
+            "preLaunchTask": "Build active C++ file",
+            "externalConsole": false
+        },
+        {
+            "name": "JavaScript: Debug active file",
+            "type": "node",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Java: Debug active file",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "${fileBasenameNoExtension}",
+            "cwd": "${fileDirname}"
+        }
+    ]
+}
