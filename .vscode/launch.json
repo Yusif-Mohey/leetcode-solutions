@@ -5,6 +5,20 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "JavaScript: Debug active file",
+            "type": "node",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "HTML: Debug active file",
+            "type": "msedge",
+            "request": "launch",
+            "file": "${file}"
+        },
+        {
             "name": "Dart: Debug active file",
             "request": "launch",
             "type": "dart",
@@ -39,14 +53,6 @@
             "MIMode": "gdb",
             "preLaunchTask": "Build active C++ file",
             "externalConsole": false
-        },
-        {
-            "name": "JavaScript: Debug active file",
-            "type": "node",
-            "request": "launch",
-            "program": "${file}",
-            "cwd": "${fileDirname}",
-            "console": "integratedTerminal"
         },
         {
             "name": "Java: Debug active file",

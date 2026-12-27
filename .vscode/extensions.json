@@ -1,6 +1,7 @@
 {
     "recommendations": [
         "ms-python.python",
+        "ms-python.black-formatter",
         "Dart-Code.dart-code",
         "ms-vscode.cpptools",
         "vscjava.vscode-java-pack"
