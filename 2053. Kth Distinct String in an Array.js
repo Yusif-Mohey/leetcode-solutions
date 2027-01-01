@@ -20,3 +20,5 @@ const arr = ["d", "b", "c", "b", "c", "a"];
 const k = 2;
 
 console.log(kthDistinct(arr, k)) // a
+
+
